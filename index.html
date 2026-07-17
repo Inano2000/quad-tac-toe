@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Quad Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <h1 class="logo">QUAD<span>TAC</span>TOE</h1>
+      <button id="menuBtn" class="icon-btn" aria-label="Restart">
+        <svg viewBox="0 0 24 24"><path d="M17.65 6.35A7.95 7.95 0 0 0 12 4a8 8 0 1 0 7.75 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+      </button>
+    </header>
+
+    <section class="players-bar" id="playersBar"></section>
+
+    <section class="board-wrap">
+      <div class="turn-banner" id="turnBanner">
+        <span class="turn-shape" id="turnShape"></span>
+        <span id="turnText">Player 1's turn</span>
+      </div>
+      <div class="board" id="board"></div>
+    </section>
+
+    <footer class="controls">
+      <button class="btn btn-secondary" id="newRoundBtn">New Round</button>
+      <button class="btn btn-primary" id="resetScoresBtn">Reset Scores</button>
+    </footer>
+  </div>
+
+  <div class="overlay hidden" id="winOverlay">
+    <div class="win-card">
+      <div class="win-shape" id="winShape"></div>
+      <h2 id="winTitle">Player 1 Wins!</h2>
+      <p id="winSub">3 in a row!</p>
+      <button class="btn btn-primary" id="playAgainBtn">Play Again</button>
+    </div>
+  </div>
+
+  <div class="confetti-layer" id="confettiLayer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
